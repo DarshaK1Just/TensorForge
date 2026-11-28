@@ -1,0 +1,20 @@
+{
+  "status": "draft_not_executed",
+  "experiment": "E1",
+  "target_relative_goodput_gain_pct": 30,
+  "model_revision": null,
+  "hardware": null,
+  "precision": null,
+  "kv_budget_bytes": null,
+  "ttft_slo_ms": null,
+  "tpot_slo_ms": null,
+  "minimum_qualified_fraction": 0.95,
+  "variants": ["tuned_static", "continuous_contiguous", "continuous_paged"],
+  "arrival_processes": ["poisson", "burst_trace"],
+  "fixed_rates_requests_per_second": null,
+  "workload_profiles": [{"input_tokens": 128, "output_tokens": 64}, {"input_tokens": 1024, "output_tokens": 256}, {"input_tokens": 2048, "output_tokens": 128}],
+  "repetitions": 5,
+  "seeds": [17, 29, 43, 71, 101],
+  "measurement_window_seconds": null,
+  "drain_deadline_seconds": null
+}

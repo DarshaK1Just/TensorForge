@@ -1,0 +1,26 @@
+# Local environments, credentials and caches
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+# Model/data and local runs (publish only curated, reviewed artifacts)
+checkpoints/
+weights/
+data/
+runs/
+wandb/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.gguf
+preflight-local.json

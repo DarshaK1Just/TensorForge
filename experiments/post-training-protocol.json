@@ -1,0 +1,19 @@
+{
+  "status": "draft_not_executed",
+  "experiment": "E2",
+  "primary_metric": "held_out_pass_at_1_exact_match",
+  "target_absolute_gain_percentage_points": 5,
+  "starting_sft_checkpoint_digest": null,
+  "model_revision": null,
+  "train_dev_test_digests": null,
+  "held_out_item_target": 1000,
+  "arms": ["frozen_sft", "continued_sft", "grpo"],
+  "resource_budget_definition": "matched accelerator time including rollouts; report tokens and wall time",
+  "budget_value": null,
+  "training_seeds": [17, 29, 43],
+  "rollout_group_size": null,
+  "grpo_loss_variant": null,
+  "decoding_config": null,
+  "verifier_revision": null,
+  "statistical_method": "paired item bootstrap with separate training-seed variability"
+}
